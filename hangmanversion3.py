@@ -14,7 +14,7 @@ words=["banana","happy","apple","mango","store","cloud","snake","funny","drink",
 "architecture", "astronomy", "geography", "literature", "philosophy",
 "calendar", "compass", "lantern", "backpack", "umbrella",
 "festival", "sculpture", "painting", "photography", "instrument"]
-hang="banana" #random.choice(words).lower()
+hang=random.choice(words).lower()
 print("Guess the letter word 6 chances to guess the word")
 word=set(hang)
 length=len(word)
