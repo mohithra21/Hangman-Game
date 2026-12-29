@@ -16,6 +16,13 @@ The player is given six chances to guess the secret word by entering individual 
 - VS Code
 - Git
 - GitHub
+## Project Structure
+```text 
+Hangman
+├── hangmanversion2.py  #Contains the Python source code that implements the Hangman game.
+└── README.md           #Contains an overview of the project and explains its features, technologies used, and 
+                        instructions for running the game.
+```
 ## How to Run
 Make sure Python 3 is installed, then run:
 
